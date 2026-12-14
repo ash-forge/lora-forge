@@ -1,4 +1,4 @@
-﻿============================================================
+============================================================
 LoRA Forge - MULTI-LICENSING AGREEMENT (3 LICENSES)
 Copyright (C) 2026 Daniel Elliott / Barrer Software.
 SPDX: AGPL-3.0-only OR LicenseRef-LoraForge-Commercial
@@ -37,7 +37,7 @@ whatever license you choose - even under GNU AGPLv3.
 
 Commercial & Resell Licensing: ssfdre38@gmail.com
 Official Website             : https://grey-liquid.com
-Official Repository          : https://github.com/ssfdre38/lora-forge
+Official Repository          : https://github.com/ash-forge/lora-forge
 
 By accepting this agreement and installing LoRA Forge without
 a separate countersigned Commercial or Resell Commercial
@@ -102,7 +102,7 @@ To request commercial pricing, evaluation terms, or an enterprise licensing agre
 
 - **Copyright Holder:** Daniel Elliott (Barrer Software)
 - **Email:** `ssfdre38@gmail.com` (Subject: `LoRA Forge Commercial License Inquiry`)
-- **Repository:** https://github.com/ssfdre38/lora-forge
+- **Repository:** https://github.com/ash-forge/lora-forge
 
 Please include a brief description of your deployment model (embedded desktop, internal studio pipeline, or hosted API/agent backend), expected user or compute scale, and whether you require enterprise support or custom emitter targets.
 
@@ -185,7 +185,7 @@ To apply for commercial resale, marketplace listing, white-label hosting, or OEM
 
 - **Licensor:** Daniel Elliott (Barrer Software)
 - **Email:** `ssfdre38@gmail.com` (Subject: `LoRA Forge Resell Commercial License Inquiry`)
-- **Repository:** https://github.com/ssfdre38/lora-forge
+- **Repository:** https://github.com/ash-forge/lora-forge
 
 Include your legal entity name, marketplace/platform or product URL, exact packaging/distribution mechanism (paid agent skill, metered API/MCP proxy, SaaS portal, or OEM bundle), proposed pricing model, and projected customer/invocation volume. **No resale or proprietary redistribution rights are granted until a written agreement is countersigned by Daniel Elliott.**
 

@@ -3,7 +3,7 @@
 #
 # LoRA Forge Windows x64 1-Line Installer (WPF Workbench + CLI + Headless Web UI)
 # Usage:
-#   irm https://raw.githubusercontent.com/ssfdre38/lora-forge/main/scripts/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/ash-forge/lora-forge/main/scripts/install.ps1 | iex
 #   .\install.ps1 -Version v0.4.4 -BindHost 100.64.0.10 -Port 8865 -ApiKey "my-secret"
 
 param(
@@ -18,7 +18,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$Repo = "ssfdre38/lora-forge"
+$Repo = "ash-forge/lora-forge"
 
 function Remove-FromUserPath([string]$Dir) {
   $cur = [Environment]::GetEnvironmentVariable("Path", "User")

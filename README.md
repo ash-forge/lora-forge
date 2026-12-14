@@ -27,10 +27,10 @@ LoRA Forge eliminates fragile Python web UIs and manual folder-prep hacks. Built
 ## Install
 
 ### Windows (Desktop Workbench + CLI + Web UI)
-- **Installer (Recommended)**: Download `LoraForge-Setup-vX.Y.Z-win-x64.exe` from [GitHub Releases](https://github.com/ssfdre38/lora-forge/releases) — installs `LoraForge.exe` (WPF Studio), `lora-forge.exe` (CLI/Web UI), optional custom Web UI IP/port/API key configuration (`%LOCALAPPDATA%\LoraForge\server.json`), Start Menu shortcuts, and `PATH` automatically (no `.NET` SDK required).
+- **Installer (Recommended)**: Download `LoraForge-Setup-vX.Y.Z-win-x64.exe` from [GitHub Releases](https://github.com/ash-forge/lora-forge/releases) — installs `LoraForge.exe` (WPF Studio), `lora-forge.exe` (CLI/Web UI), optional custom Web UI IP/port/API key configuration (`%LOCALAPPDATA%\LoraForge\server.json`), Start Menu shortcuts, and `PATH` automatically (no `.NET` SDK required).
 - **PowerShell 1-Liner**:
   ```powershell
-  irm https://raw.githubusercontent.com/ssfdre38/lora-forge/main/scripts/install.ps1 | iex
+  irm https://raw.githubusercontent.com/ash-forge/lora-forge/main/scripts/install.ps1 | iex
 
   # Or configure a custom VPN/LAN IP & port during install:
   # .\install.ps1 -BindHost 100.64.0.10 -Port 8865 -ApiKey "my-secret-token"
@@ -40,13 +40,13 @@ LoRA Forge eliminates fragile Python web UIs and manual folder-prep hacks. Built
 ### Linux / Headless GPU & Cloud TPU Servers (CLI + Browser Web UI)
 ```bash
 # Install lora-forge CLI & Headless Web UI (verifies SHA-256 automatically)
-curl -fsSL https://raw.githubusercontent.com/ssfdre38/lora-forge/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ash-forge/lora-forge/main/scripts/install.sh | bash
 
 # Or install AND start a persistent user systemd service on http://127.0.0.1:7865/
-curl -fsSL https://raw.githubusercontent.com/ssfdre38/lora-forge/main/scripts/install.sh | bash -s -- --systemd
+curl -fsSL https://raw.githubusercontent.com/ash-forge/lora-forge/main/scripts/install.sh | bash -s -- --systemd
 
 # Or bind directly to a VPN / LAN IP (e.g. NetBird / Tailscale / WireGuard) and custom port:
-curl -fsSL https://raw.githubusercontent.com/ssfdre38/lora-forge/main/scripts/install.sh | bash -s -- --systemd --host 100.64.0.10 --port 8865 --api-key "my-secret-token"
+curl -fsSL https://raw.githubusercontent.com/ash-forge/lora-forge/main/scripts/install.sh | bash -s -- --systemd --host 100.64.0.10 --port 8865 --api-key "my-secret-token"
 
 # Discover detected local / LAN / VPN IP addresses and save custom bind settings to server.json:
 lora-forge serve --list-ips

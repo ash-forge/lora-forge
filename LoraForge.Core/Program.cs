@@ -906,7 +906,7 @@ public static class Program
         Console.WriteLine($"LoRA Forge v{ver}");
         Console.WriteLine("Copyright (C) 2026 Daniel Elliott / Barrer Software. All rights reserved.");
         Console.WriteLine("License: AGPL-3.0-only OR LicenseRef-LoraForge-Commercial (run --license for details)");
-        Console.WriteLine("Source : https://github.com/ssfdre38/lora-forge");
+        Console.WriteLine("Source : https://github.com/ash-forge/lora-forge");
     }
 
     private static void PrintLicense()

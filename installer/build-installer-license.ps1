@@ -66,7 +66,7 @@ whatever license you choose - even under GNU AGPLv3.
 
 Commercial & Resell Licensing: ssfdre38@gmail.com
 Official Website             : https://grey-liquid.com
-Official Repository          : https://github.com/ssfdre38/lora-forge
+Official Repository          : https://github.com/ash-forge/lora-forge
 
 By accepting this agreement and installing LoRA Forge without
 a separate countersigned Commercial or Resell Commercial

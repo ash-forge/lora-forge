@@ -676,7 +676,7 @@
                     <DockPanel>
                         <TextBlock DockPanel.Dock="Bottom" Margin="16,8,14,12" FontSize="10" Foreground="#64748B" TextWrapping="Wrap"
                                    Text="v0.4.4 • © 2026 Daniel Elliott / Barrer Software&#x0a;AGPLv3 | Commercial | Resell"
-                                   ToolTip="Multi-licensed under GNU AGPLv3, Commercial License, and Resell License (https://github.com/ssfdre38/lora-forge). Your datasets &amp; trained LoRA weights remain 100% yours."/>
+                                   ToolTip="Multi-licensed under GNU AGPLv3, Commercial License, and Resell License (https://github.com/ash-forge/lora-forge). Your datasets &amp; trained LoRA weights remain 100% yours."/>
 
                         <ScrollViewer VerticalScrollBarVisibility="Auto">
                             <StackPanel Margin="0,12,0,8">

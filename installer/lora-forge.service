@@ -8,7 +8,7 @@
 
 [Unit]
 Description=LoRA Forge Headless Web Studio & REST/SSE API Server
-Documentation=https://github.com/ssfdre38/lora-forge
+Documentation=https://github.com/ash-forge/lora-forge
 After=network-online.target
 Wants=network-online.target
 

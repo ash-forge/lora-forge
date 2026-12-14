@@ -1428,7 +1428,7 @@ public static class TestRunner
             var healthResp = await http.GetAsync("/api/health");
             Assert(healthResp.StatusCode == HttpStatusCode.OK, $"Expected 200 /api/health, got {healthResp.StatusCode}");
             string healthBody = await healthResp.Content.ReadAsStringAsync();
-            Assert(healthBody.Contains("Barrer Software") && healthBody.Contains("https://github.com/ssfdre38/lora-forge"),
+            Assert(healthBody.Contains("Barrer Software") && healthBody.Contains("https://github.com/ash-forge/lora-forge"),
                 "Health endpoint must expose copyright and source_url");
 
             var licResp = await http.GetAsync("/api/license");

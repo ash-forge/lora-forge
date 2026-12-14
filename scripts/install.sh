@@ -4,13 +4,13 @@
 #
 # LoRA Forge Linux x64 Installer (CLI + Headless Web Studio + optional systemd service)
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/ssfdre38/lora-forge/main/scripts/install.sh | bash
-#   curl -fsSL https://raw.githubusercontent.com/ssfdre38/lora-forge/main/scripts/install.sh | bash -s -- --systemd
-#   curl -fsSL https://raw.githubusercontent.com/ssfdre38/lora-forge/main/scripts/install.sh | bash -s -- --systemd --host 100.64.0.10 --port 8865 --api-key "my-secret"
+#   curl -fsSL https://raw.githubusercontent.com/ash-forge/lora-forge/main/scripts/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/ash-forge/lora-forge/main/scripts/install.sh | bash -s -- --systemd
+#   curl -fsSL https://raw.githubusercontent.com/ash-forge/lora-forge/main/scripts/install.sh | bash -s -- --systemd --host 100.64.0.10 --port 8865 --api-key "my-secret"
 
 set -euo pipefail
 
-REPO="ssfdre38/lora-forge"
+REPO="ash-forge/lora-forge"
 VERSION="${LORAFORGE_VERSION:-latest}"
 SYSTEM_INSTALL=0
 ENABLE_SYSTEMD=0

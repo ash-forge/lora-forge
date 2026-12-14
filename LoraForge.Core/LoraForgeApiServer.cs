@@ -555,7 +555,7 @@ public sealed class LoraForgeApiServer : IDisposable
             total_jobs = _jobs.Count,
             copyright = "Copyright (C) 2026 Daniel Elliott / Barrer Software",
             license = "AGPL-3.0-only OR LicenseRef-LoraForge-Commercial",
-            source_url = "https://github.com/ssfdre38/lora-forge"
+            source_url = "https://github.com/ash-forge/lora-forge"
         };
     }
 
@@ -596,7 +596,7 @@ public sealed class LoraForgeApiServer : IDisposable
         product = "LoRA Forge (lora-forge)",
         copyright = "Copyright (C) 2026 Daniel Elliott / Barrer Software. All rights reserved.",
         spdx = "AGPL-3.0-only OR LicenseRef-LoraForge-Commercial",
-        source_url = "https://github.com/ssfdre38/lora-forge",
+        source_url = "https://github.com/ash-forge/lora-forge",
         licenses = new[]
         {
             "GNU Affero General Public License v3.0 (AGPLv3 — includes Section 13 network-interaction Corresponding Source disclosure)",
