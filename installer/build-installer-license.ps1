@@ -64,7 +64,7 @@ generate or clean, and trained LoRA weights (.safetensors)
 produced by running LoRA Forge belong 100% to you under
 whatever license you choose - even under GNU AGPLv3.
 
-Commercial & Resell Licensing: ssfdre38@gmail.com
+Commercial & Resell Licensing: sales@barrersoftware.com
 Official Website             : https://grey-liquid.com
 Official Repository          : https://github.com/ash-forge/lora-forge
 

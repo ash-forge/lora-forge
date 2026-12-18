@@ -604,7 +604,7 @@ public sealed class LoraForgeApiServer : IDisposable
             "LoRA Forge Resell, Marketplace & OEM Commercial License (RESELL_COMMERCIAL_LICENSE.md)"
         },
         user_outputs = "Datasets, generated captions, and trained LoRA .safetensors weights belong 100% to the user with zero copyleft encumbrance.",
-        commercial_contact = "ssfdre38@gmail.com"
+        commercial_contact = "sales@barrersoftware.com"
     };
 
     private static object HandleScan(JsonElement root, CancellationToken ct)

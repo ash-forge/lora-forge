@@ -30,7 +30,7 @@ Please **do not** disclose unpatched security vulnerabilities in public GitHub i
 Report security issues privately to:
 
 - **Security Contact:** Daniel Elliott (Barrer Software)
-- **Email:** `ssfdre38@gmail.com` (Subject: `[SECURITY] LoRA Forge Vulnerability Report`)
+- **Email:** `support@barrersoftware.com` (Subject: `[SECURITY] LoRA Forge Vulnerability Report`)
 - **Repository:** https://github.com/ash-forge/lora-forge
 
 Include reproduction steps, affected component/commit hash, and any suggested mitigation. We aim to acknowledge reports within 72 hours.

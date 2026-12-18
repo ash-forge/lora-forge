@@ -927,7 +927,7 @@ public static class Program
               Your datasets, generated captions, and trained LoRA .safetensors weights remain 100% yours
               with zero copyleft encumbrance.
 
-            Commercial Licensing Contact: ssfdre38@gmail.com
+            Commercial Licensing Contact: sales@barrersoftware.com
             """);
     }
 
