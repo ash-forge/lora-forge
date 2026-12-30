@@ -3047,6 +3047,8 @@ def compute_diffusion_loss(
                 optimizer = torch.optim.AdamW([p for p in model.parameters() if p.requires_grad], lr=LR, weight_decay=1e-2)
                 sample_batches = build_epoch_batches(cached_entries, BATCH_SIZE, seed=42)
                 steps_per_epoch = max(1, math.ceil(len(sample_batches) / max(1, GRAD_ACCUM)))
+                if args.max_steps > 0:
+                    args.epochs = max(args.epochs, math.ceil(args.max_steps / steps_per_epoch))
                 planned_steps = args.max_steps if args.max_steps > 0 else (steps_per_epoch * args.epochs)
                 lr_sched = torch.optim.lr_scheduler.LambdaLR(optimizer, lambda s: lr_lambda(s, max(1, planned_steps)))
                 scaler = torch.amp.GradScaler("cuda", enabled=(device.type == "cuda" and use_amp and amp_dtype == torch.float16))
@@ -3542,6 +3544,9 @@ def compute_diffusion_loss(
                 last_epoch = start_epoch
                 model = model.to(device)
 
+                vid_steps_per_epoch = max(1, math.ceil(len(cache_files) / max(1, GRAD_ACCUM)))
+                if args.max_steps > 0:
+                    args.epochs = max(args.epochs, math.ceil(args.max_steps / vid_steps_per_epoch))
                 for epoch in range(start_epoch, args.epochs):
                     last_epoch = epoch
                     for cf in cache_files:

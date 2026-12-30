@@ -1240,6 +1240,13 @@ public static class TestRunner
                     $"LocalCpu {arch} should support local .safetensors checkpoints via from_single_file");
                 Assert(plan.EmittedFiles[pyKey].Contains("resolve_cpu_precision") && plan.EmittedFiles[pyKey].Contains("channels_last"),
                     $"LocalCpu {arch} should include ISA-aware precision and channels_last CPU tuning");
+                Assert(plan.EmittedFiles[pyKey].Contains("args.epochs = max(args.epochs, math.ceil(args.max_steps / steps_per_epoch))"),
+                    $"LocalCpu {arch} should auto-expand epochs when max_steps exceeds 1 epoch");
+            }
+            if (isVid)
+            {
+                Assert(plan.EmittedFiles[pyKey].Contains("args.epochs = max(args.epochs, math.ceil(args.max_steps / vid_steps_per_epoch))"),
+                    $"LocalCpu video {arch} should auto-expand epochs when max_steps exceeds 1 epoch");
             }
         }
 
